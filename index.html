@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dashboard de Ventas - IS093A Desarrollo Web" />
+    <meta name="author" content="Ingeniería de Sistemas UNCP" />
+    <title>Dashboard de Ventas</title>
+
+    <!--
+      PASO 5 - CSR:
+      Los meta tags SEO y viewport van aquí en index.html,
+      NO dentro de componentes JSX, porque en CSR el HTML
+      inicial está vacío (el bot de búsqueda ve solo este head).
+      React inyecta el DOM dinámicamente en #root DESPUÉS
+      de que el bundle JS se descarga y ejecuta.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- En CSR este div está VACÍO al hacer "View Page Source" -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

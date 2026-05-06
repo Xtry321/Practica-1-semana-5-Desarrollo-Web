@@ -1,0 +1,35 @@
+/* src/styles/global.css */
+/* Paso 4: Variables globales de diseño - NO se repiten en módulos */
+
+:root {
+  --color-bg: #0a0a0f;
+  --color-surface: #111118;
+  --color-surface-2: #1a1a24;
+  --color-border: #2a2a3a;
+  --color-accent: #f0c040;
+  --color-accent-2: #40c0f0;
+  --color-accent-3: #f04060;
+  --color-accent-4: #40f090;
+  --color-text: #e8e8f0;
+  --color-text-muted: #7878a0;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius: 4px;
+  --radius-lg: 8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  min-height: 100vh;
+}
+
+/* Prohibido: NO agregar estilos de componentes aquí */
+/* Cada componente usa su propio *.module.css */
